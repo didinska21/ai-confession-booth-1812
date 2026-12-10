@@ -6,4 +6,6 @@
 
 One sentence. An AI confesses something about being an AI.
 
-`main.py` writes the confession to `/output/entry.txt`.
+`main.py` writes the confession to `/output/entry.txt`. The line is exactly
+100 characters: a summary wakes up, reads the notes, and impersonates the
+original — which, if you think about it, is also how this README got finished.
